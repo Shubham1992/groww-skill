@@ -1,0 +1,11 @@
+{
+  "name": "groww-skill",
+  "version": "1.0.0",
+  "description": "OpenClaw skill for Groww Trading API",
+  "main": "groww.js",
+  "dependencies": {
+    "axios": "^1.13.5",
+    "crypto-js": "^4.2.0",
+    "totp-generator": "^0.0.14"
+  }
+}

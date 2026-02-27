@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Credentials — NEVER commit these
+*.credentials
+credentials
+groww-config.json
+.env
+.env.*
+*.key
+*.secret
+*.pem
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Runtime
+*.log
+/tmp/
